@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn HTML, CSS & JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Web<span>Basics</span></h1>
+    <nav>
+      <button class="tab active" data-target="html">HTML</button>
+      <button class="tab" data-target="css">CSS</button>
+      <button class="tab" data-target="js">JavaScript</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="html" class="lesson visible">
+      <h2>HTML — Structure</h2>
+      <p>HTML gives your page its skeleton: headings, paragraphs, links, images.</p>
+      <pre><code>&lt;h1&gt;Hello!&lt;/h1&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre>
+      <iframe width="420" height="315"
+      src="https://www.youtube.com/embed/UB1O30fR-EE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+      </iframe>
+    </section>
+
+    <section id="css" class="lesson">
+      <h2>CSS — Style</h2>
+      <p>CSS controls colors, spacing, fonts, and layout.</p>
+      <pre><code>h1 {
+  color: teal;
+  font-size: 2rem;
+}</code></pre>
+    </section>
+
+    <section id="js" class="lesson">
+      <h2>JavaScript — Behavior</h2>
+      <p>JS makes your page interactive. Try the counter below!</p>
+      <iframe width="420" height="315"
+      src="https://www.youtube.com/watch?v=EerdGm-ehJQ">
+      </iframe>
+      <button id="counterBtn">Clicked 0 times</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Click a tab above to switch lessons.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
